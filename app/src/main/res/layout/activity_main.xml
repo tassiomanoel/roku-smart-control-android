@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0E1015"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="24dp"
+        android:paddingBottom="20dp">
+
+        <!-- Header + Seletor de TV -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="14dp"
+            android:layout_marginBottom="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ROKU REMOTE"
+                android:textColor="#94A3B8"
+                android:textSize="11sp"
+                android:letterSpacing="0.12"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtTvAtiva"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TV da GI • 192.168.1.7"
+                android:textColor="#F8FAFC"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="2dp"
+                android:layout_marginBottom="12dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="10dp">
+
+                <Button
+                    android:id="@+id/btnTvGi"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_btn_secondary"
+                    android:text="GI Tv"
+                    android:textAllCaps="false"
+                    android:textColor="#F8FAFC"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/btnTvJoss"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="10dp"
+                    android:background="@drawable/bg_btn_secondary"
+                    android:text="Tássio Tv"
+                    android:textAllCaps="false"
+                    android:textColor="#94A3B8"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <EditText
+                    android:id="@+id/editIp"
+                    android:layout_width="0dp"
+                    android:layout_height="42dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_btn_dpad"
+                    android:paddingHorizontal="12dp"
+                    android:hint="IP da TV selecionada"
+                    android:inputType="text"
+                    android:textColor="#E2E8F0"
+                    android:textColorHint="#64748B"
+                    android:textSize="14sp" />
+
+                <Button
+                    android:id="@+id/btnSalvarIp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="42dp"
+                    android:layout_marginStart="8dp"
+                    android:paddingHorizontal="16dp"
+                    android:background="@drawable/bg_btn_secondary"
+                    android:text="Salvar"
+                    android:textAllCaps="false"
+                    android:textColor="#E2E8F0" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Botão Principal: Pular Anúncio -->
+        <Button
+            android:id="@+id/btnPular"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:background="@drawable/bg_btn_primary"
+            android:text="PULAR ANÚNCIO"
+            android:textAllCaps="false"
+            android:textColor="#052E16"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.04"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Controles de Áudio / Volume -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:orientation="horizontal"
+            android:padding="10dp"
+            android:layout_marginBottom="14dp">
+
+            <Button
+                android:id="@+id/btnMutar"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_btn_secondary"
+                android:text="Mutar"
+                android:textAllCaps="false"
+                android:textColor="#F8FAFC" />
+
+            <Button
+                android:id="@+id/btnVolMenos"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_btn_secondary"
+                android:text="Vol -"
+                android:textAllCaps="false"
+                android:textColor="#F8FAFC" />
+
+            <Button
+                android:id="@+id/btnVolMais"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_btn_secondary"
+                android:text="Vol +"
+                android:textAllCaps="false"
+                android:textColor="#F8FAFC" />
+        </LinearLayout>
+
+        <!-- Direcionais (D-Pad) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="14dp"
+            android:layout_marginBottom="14dp">
+
+            <Button
+                android:id="@+id/btnCima"
+                android:layout_width="112dp"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_btn_dpad"
+                android:text="▲"
+                android:textColor="#F8FAFC"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginBottom="8dp">
+
+                <Button
+                    android:id="@+id/btnEsquerda"
+                    android:layout_width="96dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/bg_btn_dpad"
+                    android:text="◀"
+                    android:textColor="#F8FAFC"
+                    android:textSize="16sp" />
+
+                <Button
+                    android:id="@+id/btnOk"
+                    android:layout_width="96dp"
+                    android:layout_height="48dp"
+                    android:layout_marginHorizontal="8dp"
+                    android:background="@drawable/bg_btn_secondary"
+                    android:text="OK"
+                    android:textAllCaps="false"
+                    android:textColor="#F8FAFC"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/btnDireita"
+                    android:layout_width="96dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/bg_btn_dpad"
+                    android:text="▶"
+                    android:textColor="#F8FAFC"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnBaixo"
+                android:layout_width="112dp"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_btn_dpad"
+                android:text="▼"
+                android:textColor="#F8FAFC"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <!-- Utilitários: Voltar e XML -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="14dp">
+
+            <Button
+                android:id="@+id/btnVoltar"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_btn_secondary"
+                android:text="Voltar"
+                android:textAllCaps="false"
+                android:textColor="#E2E8F0" />
+
+            <Button
+                android:id="@+id/btnStatus"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_weight="1"
+                android:layout_marginStart="10dp"
+                android:background="@drawable/bg_btn_secondary"
+                android:text="Ler XML Player"
+                android:textAllCaps="false"
+                android:textColor="#E2E8F0" />
+        </LinearLayout>
+
+        <!-- Console de Status / XML -->
+        <TextView
+            android:id="@+id/txtStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:padding="12dp"
+            android:fontFamily="monospace"
+            android:text="Pronto para conectar na TV da GI..."
+            android:textColor="#94A3B8"
+            android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>
